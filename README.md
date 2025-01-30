@@ -1,12 +1,12 @@
-# Friends of Girl Develop It Columbus
+# RALF
 A simple project to practice using Git and creating pull requests! We're
 compiling a list of the names of the wonderful people who make up this
 organization. Are you one of us? Please add your own name to the list!
 
-[View the list here!](https://csteinert.github.io/friends-of-gdic/)
+[View the list here!](https://csteinert.github.io/RALF/)
 
 ## How to Contribute
-Check out the [issues](https://github.com/csteinert/friends-of-gdic/issues)
+Check out the [issues](https://github.com/csteinert/RALF/issues)
 for ideas of things to do with this repository! Adding your name to the list is
 just one of the options here! If you think there are other improvements that
 can be made to the project that aren't listed in the issues... *add a new issue*!
@@ -35,7 +35,7 @@ Click the fork button to create a copy of the repository in your GitHub account.
 
 ### Clone the Repository
 In your forked repository, click the "Clone or Download" button. Copy the link to your repository.
-- you can tell that if the repository is yours if the link says ``` https://github.com/<your_user_name>/friends-of-gdic ```
+- you can tell that if the repository is yours if the link says ``` https://github.com/<your_user_name>/RALF ```
 
 Open the console. 
 Navigate to the folder you want to place the repository (if necessary). 
