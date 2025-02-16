@@ -1,4 +1,4 @@
-# avaliacafe
+# grace
 A simple project to practice using Git and creating pull requests! We're
 compiling a list of the names of the wonderful people who make up this
 organization. Are you one of us? Please add your own name to the list!
